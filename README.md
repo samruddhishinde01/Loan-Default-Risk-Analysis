@@ -101,4 +101,3 @@ The findings highlight how loan grade, home ownership, loan-to-income ratio, and
 
 The analysis helps identify higher-risk customer segments and applications that may benefit from additional manual review.
 
-*Note: Default rates in this project represent historical patterns in the dataset. They are not predictions of an individual customer's future default probability.*
