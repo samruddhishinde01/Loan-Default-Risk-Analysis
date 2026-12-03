@@ -87,7 +87,7 @@ The Power BI report contains two pages:
 
 ### Page 1 – Loan Default Overview
 
-![Page 1 Dashboard](Screenshots/overview.png)
+![Page 1 Dashboard](Dashboard_Screenshots/overview.png)
 
 ### Page 2 – Loan Risk & Manual Review
 ![Page 2 Dashboard](analysis.png)
